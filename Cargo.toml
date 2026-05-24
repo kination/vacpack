@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "vacpack-cli",
+    "vacpack-core",
+    "vacpack-format",
+    "vacpack-engine",
+    "vacpack-iceberg",
+    "vacpack-conformance",
+]
+
